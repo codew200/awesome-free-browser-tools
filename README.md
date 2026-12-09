@@ -140,6 +140,7 @@ Free tools and usable free tiers are included. Account requirements, usage limit
 | RegExr | Build and test regular expressions with interactive references. | [regexr.com](https://regexr.com/) |
 | Diffchecker | Compare text and inspect differences between two versions. | [diffchecker.com](https://www.diffchecker.com/) |
 | Text Compare | Compare two blocks of text and highlight their differences. | [text-compare.com](https://text-compare.com/) |
+| Text Tool Shed | Count words and compare drafts in the browser without uploading text. | [texttoolshed.com](https://texttoolshed.com/) |
 | WordCounter | Count words and characters and inspect writing statistics. | [wordcounter.net](https://wordcounter.net/) |
 | Hemingway Editor | Highlight complex sentences and common readability issues in the free web editor. | [hemingwayapp.com](https://hemingwayapp.com/) |
 | LanguageTool | Check spelling, grammar, and basic style with free and premium options. | [languagetool.org](https://languagetool.org/) |
