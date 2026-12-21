@@ -71,6 +71,8 @@ Free tools and usable free tiers are included. Account requirements, usage limit
 | Fotor | Edit photos, make collages, and use design templates online. | [fotor.com](https://www.fotor.com/) |
 | CompressFly Split Image | Divide an image into smaller tiles. | [compressfly.com](https://compressfly.com/edit-image/split-image) |
 
+| PixelArtHive | Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally. | [pixelarthive.com](https://pixelarthive.com/) |
+
 ## PDF editing and organization
 
 | Tool | What it does | Link |
