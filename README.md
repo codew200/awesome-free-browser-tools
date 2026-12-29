@@ -87,6 +87,7 @@ Free tools and usable free tiers are included. Account requirements, usage limit
 | CompressFly Protect PDF | Add password protection to a PDF. | [compressfly.com](https://compressfly.com/pdf-tools/protect-pdf) |
 | PDFescape | Annotate PDFs and fill forms in an online PDF editor. | [pdfescape.com](https://www.pdfescape.com/) |
 | CompressFly Unlock PDF | Remove password protection when you have the required password. | [compressfly.com](https://compressfly.com/pdf-tools/unlock-pdf) |
+| PDFCraft | Merge, split, compress, convert and edit PDFs in the browser, no sign-up and no file upload to a server. | [freewebapp.pages.dev/pdfcraft](https://freewebapp.pages.dev/pdfcraft) |
 
 ## PDF conversion and extraction
 
